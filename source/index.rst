@@ -1,5 +1,5 @@
-A256S AI 核心板产品规格书
-=========================
+A256S AI 核心板在线文档
+=======================
 
 .. raw:: html
 
@@ -15,17 +15,17 @@ A256S AI 核心板产品规格书
      <span>单 5V 供电</span>
    </div>
 
-**A256S** 是爱芯元智基于 **AX8860P** 推出的边缘 AI 核心板，在 ``78 × 78 mm`` 的紧凑尺寸内集成了 SoC、最高 128 GB 的 256-bit LPDDR5X 内存、板载存储与全部电源转换，通过 644 针 LPCAMM2 型连接器与载板连接，仅需单一 5V 供电。
+**A256S** 是爱芯元智基于 **AX8860P** 推出的边缘 AI 核心板，在 ``78 × 78 mm`` 的紧凑尺寸内集成了 SoC、最高 128 GB 的 256-bit LPDDR5X 内存、板载存储与全部电源转换，通过 644 针 LPCAMM2 型连接器与载板连接，仅需单一 5V 供电。本站收录 A256S 快速上手指南与完整硬件产品规格书。
 
 .. figure:: _static/01_overview/a256s_module.png
    :alt: A256S AI 核心板外观图
    :width: 420px
    :align: center
 
-   A256S AI 核心板（V1.1 | 2026 年 11 月）
+   A256S AI 核心板（快速上手 V1.2 ｜ 产品规格书 V1.1）
 
-按设计任务速查
---------------
+按使用与设计任务速查
+--------------------
 
 .. list-table::
    :header-rows: 1
@@ -33,6 +33,8 @@ A256S AI 核心板产品规格书
 
    * - 你想了解什么
      - 对应章节
+   * - 开发板开箱接线、DBG 串口连线、AXDL 固件烧录与 USB3 NCM 传文件
+     - :doc:`00_quick_start/index`
    * - 芯片算力、内存容量、规格参数与多模组典型负载
      - :doc:`01_overview/index`
    * - 核心板整体功能框图与板面/底面器件布局
@@ -52,6 +54,12 @@ A256S AI 核心板产品规格书
 
    release_notes
    preface
+
+.. toctree::
+   :maxdepth: 2
+   :caption: 快速上手
+
+   00_quick_start/index
 
 .. toctree::
    :maxdepth: 2

@@ -41,7 +41,7 @@ exclude_patterns = []
 
 html_theme = 'sphinx_book_theme'
 html_static_path = ['_static']
-html_title = 'A256S AI 核心板产品规格书'
+html_title = 'A256S AI 核心板在线文档'
 html_logo = '_static/axera_logo.png'
 html_css_files = ['css/custom.css']
 

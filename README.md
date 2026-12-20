@@ -4,7 +4,7 @@
 
 ## 1. 项目简介
 
-**a256s-docs** 是爱芯元智 **A256S AI 核心板**（基于 AX8860P）的在线技术文档仓库，参考 [awesome-docs](https://github.com/AXERA-TECH/awesome-docs) 的 Sphinx + MyST + `sphinx-book-theme` 架构构建，完整收录《A256S 产品规格书 V1.1》的产品概述、系统框图、接口说明、644 针 LPCAMM2 引脚定义、电源与散热及机械尺寸等核心硬件资料。
+**a256s-docs** 是爱芯元智 **A256S AI 核心板**（基于 AX8860P）的在线技术文档仓库，参考 [awesome-docs](https://github.com/AXERA-TECH/awesome-docs) 的 Sphinx + MyST + `sphinx-book-theme` 架构构建，完整收录《A256S 快速上手文档 V1.2》与《A256S 产品规格书 V1.1》的开箱烧录、外设使用、产品概述、系统框图、接口说明、644 针 LPCAMM2 引脚定义、电源与散热及机械尺寸等核心资料。
 
 ## 2. 本地编译与预览
 
