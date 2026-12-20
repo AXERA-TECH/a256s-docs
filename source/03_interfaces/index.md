@@ -1,24 +1,18 @@
 (sec-interfaces)=
-# 接口说明
+# 核心板接口与设计指南
 
-本章介绍 A256S 核心板对外引出的高速互联、网络、低速外设与系统控制接口。本章信号名即 [引脚表](sec-pin-table) 中的连接器引脚名。
+本章面向载板硬件工程师，系统说明 A256S 核心板经 644 针 LPCAMM2 连接器引出的全部高速互联、网络、低速复用外设及系统控制接口。文中所有信号名均与 [完整引脚表](sec-pin-table) 保持一致。
 
 ```{toctree}
 :maxdepth: 1
 
-pcie_axlink
-shared_serdes
-usb
-ethernet
-gpio_mux
+high_speed
+gpio_peripherals
 system_control
 ```
 
 **本章内容**
 
-- **[PCIe 5.0 / AXLink](sec-pcie)**：3 路 PCIe 5.0 x4（支持 x8 合并）与 AXLink 1.0 芯片间互联，含参考时钟与交流耦合电容设计要求。
-- **[共享 SerDes：PCIe 3.0 / USB 3.0 / 10GbE](sec-serdes)**：1 路多协议复用 SerDes 通道配置说明。
-- **[USB](sec-usb)**：USB 3.0 / USB 2.0 双角色接口说明。
-- **[以太网](sec-eth)**：10GbE（共享 SerDes）与 1× RGMII（GPIO0）接口说明。
-- **[GPIO 与复用外设](sec-gpio)**：32 路 3.3V + 1 路 1.8V GPIO 分组、IO 参考电压引脚与完整外设引脚分配。
-- **[系统控制](sec-sysctrl)**：系统复位、板载 ADC 分配及启动模式配置电阻逐位说明。
+- **[高速互联与网络](sec-high-speed)**：3 路 PCIe 5.0 x4 / AXLink 1.0（含 x8 合并、REFCLK 与交流耦合电容要求）、共享 SerDes（PCIe 3.0 / USB 3.0 / 10GbE）、USB 3.0 / 2.0 及 10GbE / RGMII 以太网接口。
+- **[GPIO 与外设复用](sec-gpio)**：32 路 3.3V + 1 路 1.8V GPIO 电压域分组、`VDDIO_*` 参考电压防倒灌规范及完整外设引脚分配。
+- **[系统控制与启动模式](sec-sysctrl)**：复位与下载控制信号、板载 10 位 ADC 分配情况，以及 eMMC / QSPI NOR / PCIe 5.0 x8 Endpoint / 下载模式逐位配置规范。

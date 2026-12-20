@@ -1,9 +1,9 @@
 (sec-pin-table)=
-# 引脚表
+# 完整引脚表（644 针）
 
-引脚按 Bank 和位置排列。电源、地和 NC 引脚汇总在表末并列出全部编号，可直接用页面搜索（`Ctrl+F`）定位任意位置。信号类型与 IO 电平缩写见 [信号类型](sec-signal-types)。
+本表按 Bank 和位置顺序列出全部 **105 个信号与 IO 电压参考引脚**，并在文末汇总列出 **82 个 `VSYS_5V0`**、**453 个 `GND`** 与 **4 个 `NC`** 的全部编号，支持直接使用浏览器 `Ctrl+F` 搜索定位任意引脚号或信号名。缩写定义见 [信号类型与 IO 电平缩写](sec-signal-types)。
 
-**表 4-3 引脚表（信号与 IO 电压参考引脚，共 105 针）**
+## 信号与 IO 电压参考引脚（105 针）
 
 | 引脚名 | 引脚号 | 类型 | IO 电平 | 说明 |
 | --- | --- | --- | --- | --- |
@@ -60,16 +60,16 @@
 | `PCIE5_PHY2_RX1_P` | `K40` | `I` | `Diff` | PCIe 5.0 PHY2 通道 1 RX+ |
 | `PCIE5_PHY2_RX2_P` | `K42` | `I` | `Diff` | PCIe 5.0 PHY2 通道 2 RX+ |
 | `PCIE5_PHY2_RX3_M` | `K44` | `I` | `Diff` | PCIe 5.0 PHY2 通道 3 RX- |
-| `USB_DM` | `L1` | `I/O` | `3.3 V` | USB 2.0 D-（USB 3.0 端口的 USB 2.0 信号对）。 |
+| `USB_DM` | `L1` | `I/O` | `3.3 V` | USB 2.0 D-（USB 3.0 端口的 USB 2.0 信号对） |
 | `GPIO0_A06` | `L24` | `I/O` | `3.3 V (G3)` | `RGMII_TXD1` / `PWM2_7` / `GPIO0_A06`（复用功能） |
 | `GPIO0_A07` | `L25` | `I/O` | `3.3 V (G3)` | `RGMII_TXD0` / `PWM2_8` / `GPIO0_A07`（复用功能） |
 | `GPIO0_A05` | `L26` | `I/O` | `3.3 V (G3)` | `RGMII_TXD2` / `UART1_RXD` / `PWM2_6` / `GPIO0_A05`（复用功能） |
 | `GPIO0_A04` | `L27` | `I/O` | `3.3 V (G3)` | `RGMII_TXD3` / `UART1_TXD` / `PWM2_5` / `GPIO0_A04`（复用功能） |
-| `BOOTMODE0` | `L30` | `I` | `1.8 V (G1)` | 启动配置引脚 0（见 [表 3-8 启动模式](tab-boot-mode)）。模组上 47 kΩ 上拉（eMMC 版；NOR 版为下拉）；PCIe x8 Endpoint 启动时载板用 4.7 kΩ 上拉到 `VDDIO_1V8`（`P28`）覆盖。 |
-| `BOOTMODE3` | `L31` | `I` | `1.8 V (G1)` | 启动配置引脚 3（见 [表 3-8 启动模式](tab-boot-mode)）。模组上 47 kΩ 下拉（eMMC / NOR 版相同）；PCIe x8 Endpoint 启动时载板用 4.7 kΩ 上拉到 `VDDIO_1V8`（`P28`）覆盖。 |
+| `BOOTMODE0` | `L30` | `I` | `1.8 V (G1)` | 启动配置引脚 0（见 [启动模式配置](tab-boot-mode)）。模组上 47 kΩ 上拉（eMMC 版；NOR 版为下拉）；PCIe x8 Endpoint 启动时载板用 4.7 kΩ 上拉到 `VDDIO_1V8`（`P28`）覆盖。 |
+| `BOOTMODE3` | `L31` | `I` | `1.8 V (G1)` | 启动配置引脚 3（见 [启动模式配置](tab-boot-mode)）。模组上 47 kΩ 下拉（eMMC / NOR 版相同）；PCIe x8 Endpoint 启动时载板用 4.7 kΩ 上拉到 `VDDIO_1V8`（`P28`）覆盖。 |
 | `GPIO1_A03` | `L33` | `I/O` | `3.3 V (G0)` | `QSPI_SIO2` / `I2C2_SDA` / `TDM_M_SDI0` / `SPI_M1_CS1` / `PG_G0_3` / `PWM1_4` / `GPIO1_A03`（复用功能） |
 | `SYS_RSTN` | `L34` | `I` | `1.8 V (G1)` | 低有效系统复位输入。模组上 4.7 kΩ 上拉至 1.8 V。 |
-| `USB_DP` | `M1` | `I/O` | `3.3 V` | USB 2.0 D+（USB 3.0 端口的 USB 2.0 信号对）。 |
+| `USB_DP` | `M1` | `I/O` | `3.3 V` | USB 2.0 D+（USB 3.0 端口的 USB 2.0 信号对） |
 | `PCIE5_PHY1_REFCLK_M` | `M12` | `I` | `Diff` | PCIe 5.0 PHY1 参考时钟输入-（100 MHz，由载板提供） |
 | `PCIE5_PHY1_TX3_P` | `M14` | `O` | `Diff` | PCIe 5.0 PHY1 通道 3 TX+ |
 | `PCIE5_PHY1_TX2_P` | `M16` | `O` | `Diff` | PCIe 5.0 PHY1 通道 2 TX+ |
@@ -79,9 +79,9 @@
 | `GPIO0_A08` | `M25` | `I/O` | `3.3 V (G3)` | `RGMII_MDCK` / `PWM3_1` / `GPIO0_A08`（复用功能） |
 | `GPIO0_A11` | `M26` | `I/O` | `3.3 V (G3)` | `RGMII_RXD2` / `I2C1_SCL` / `PWM3_4` / `GPIO0_A11`（复用功能） |
 | `GPIO0_A15` | `M27` | `I/O` | `3.3 V (G3)` | `RGMII_RXCLK` / `TDM_S_SCLK` / `PWM3_8` / `GPIO0_A15`（复用功能） |
-| `BOOTMODE2` | `M31` | `I` | `1.8 V (G1)` | 启动配置引脚 2（见 [表 3-8 启动模式](tab-boot-mode)）。模组上 47 kΩ 上拉（eMMC 版；NOR 版为下拉）；PCIe x8 Endpoint 启动时载板用 4.7 kΩ 下拉到 `GND` 覆盖。 |
-| `GPIO1_A02` | `M33` | `I/O` | `3.3 V (G0)` | `QSPI_CLK` / `TDM_M_SCLK` / `SPI_M1_CLK` / `PG_G0_2` / `PWM1_3` / `GPIO1_A02`。模组上无上下拉。PCIe x8 Endpoint 启动时载板用 4.7 kΩ 下拉（见 [表 3-8 启动模式](tab-boot-mode)）。 |
-| `GPIO1_A05` | `M34` | `I/O` | `3.3 V (G0)` | `QSPI_CS0_N` / `CLK_AUX0` / `SPI_M1_CS0` / `PG_G0_5` / `PWM1_6` / `GPIO1_A05`。模组上无上下拉。PCIe x8 Endpoint 启动时载板用 4.7 kΩ 上拉至 `VDDIO_G0`（`P29`）（见 [表 3-8 启动模式](tab-boot-mode)）。 |
+| `BOOTMODE2` | `M31` | `I` | `1.8 V (G1)` | 启动配置引脚 2（见 [启动模式配置](tab-boot-mode)）。模组上 47 kΩ 上拉（eMMC 版；NOR 版为下拉）；PCIe x8 Endpoint 启动时载板用 4.7 kΩ 下拉到 `GND` 覆盖。 |
+| `GPIO1_A02` | `M33` | `I/O` | `3.3 V (G0)` | `QSPI_CLK` / `TDM_M_SCLK` / `SPI_M1_CLK` / `PG_G0_2` / `PWM1_3` / `GPIO1_A02`。模组上无上下拉。PCIe x8 Endpoint 启动时载板用 4.7 kΩ 下拉（见 [启动模式配置](tab-boot-mode)）。 |
+| `GPIO1_A05` | `M34` | `I/O` | `3.3 V (G0)` | `QSPI_CS0_N` / `CLK_AUX0` / `SPI_M1_CS0` / `PG_G0_5` / `PWM1_6` / `GPIO1_A05`。模组上无上下拉。PCIe x8 Endpoint 启动时载板用 4.7 kΩ 上拉至 `VDDIO_G0`（`P29`）（见 [启动模式配置](tab-boot-mode)）。 |
 | `PCIE5_PHY2_TX0_P` | `M38` | `O` | `Diff` | PCIe 5.0 PHY2 通道 0 TX+ |
 | `PCIE5_PHY2_TX1_P` | `M40` | `O` | `Diff` | PCIe 5.0 PHY2 通道 1 TX+ |
 | `PCIE5_PHY2_TX2_M` | `M42` | `O` | `Diff` | PCIe 5.0 PHY2 通道 2 TX- |
@@ -98,7 +98,7 @@
 | `GPIO0_A12` | `N25` | `I/O` | `3.3 V (G3)` | `RGMII_RXD1` / `TDM_S_LRCK` / `PWM3_5` / `GPIO0_A12`（复用功能） |
 | `GPIO0_A10` | `N26` | `I/O` | `3.3 V (G3)` | `RGMII_RXD3` / `I2C1_SDA` / `PWM3_3` / `GPIO0_A10`（复用功能） |
 | `GPIO0_A14` | `N27` | `I/O` | `3.3 V (G3)` | `RGMII_RXDV` / `TDM_S_SDI0` / `PWM3_7` / `GPIO0_A14`（复用功能） |
-| `BOOTMODE1` | `N31` | `I` | `1.8 V (G1)` | 启动配置引脚 1（见 [表 3-8 启动模式](tab-boot-mode)）。模组上 47 kΩ 下拉（eMMC / NOR 版相同）；PCIe x8 Endpoint 启动时载板用 4.7 kΩ 上拉到 `VDDIO_1V8`（`P28`）覆盖。 |
+| `BOOTMODE1` | `N31` | `I` | `1.8 V (G1)` | 启动配置引脚 1（见 [启动模式配置](tab-boot-mode)）。模组上 47 kΩ 下拉（eMMC / NOR 版相同）；PCIe x8 Endpoint 启动时载板用 4.7 kΩ 上拉到 `VDDIO_1V8`（`P28`）覆盖。 |
 | `BOOT_MODE4` | `N33` | `I` | `1.8 V (G1)` | 下载模式控制。模组上 4.7 kΩ 上拉至 1.8 V（串 1 kΩ）。复位时为低 = USB 2.0 / UART 下载模式；载板若加上拉须接 `VDDIO_1V8`（`P28`）。 |
 | `GPIO1_A04` | `N34` | `I/O` | `3.3 V (G0)` | `QSPI_SIO1` / `I2C2_SCL` / `TDM_M_MCLK` / `PG_G0_4` / `PWM1_5` / `GPIO1_A04`（复用功能） |
 | `PCIE5_PHY2_TX0_M` | `N38` | `O` | `Diff` | PCIe 5.0 PHY2 通道 0 TX- |
@@ -119,7 +119,7 @@
 
 ### `VSYS_5V0`（82 针）
 
-5 V 系统供电输入（82 针），**全部连接**，并均匀接入载板电源平面（见 [电源输入](sec-power-input)）。
+5 V 系统供电输入（82 针），**全部连接**，并均匀接入载板电源平面（见 [电源与散热规范](sec-power-thermal)）。
 
 ```text
 A1, A2, A3, A4, A5, A6, A7, A8, A9, A10, A11, A12, A24, A25, A26, A27, A28, A29, A30, A31, A32, A33, A34, A35, A36, A37, A38, A39, A40, A41, A42, A43, A44, A45, A46,
@@ -150,7 +150,7 @@ P1, P5, P6, P7, P8, P9, P10, P11, P12, P13, P14, P15, P16, P17, P18, P19, P20, P
 
 ### `NC`（4 针）
 
-不连接（4 针），**悬空**。
+不连接（4 针），**保持悬空**。
 
 ```text
 J26, J28, M30, N30
