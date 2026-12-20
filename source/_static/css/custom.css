@@ -1,0 +1,45 @@
+/* A256S 文档样式优化：提升硬件规格表、引脚表与白底技术图在明暗主题下的可读性 */
+
+/* 确保白底技术图在深色模式下依然清晰锐利 */
+.bd-article img.spec-figure,
+.bd-article figure img {
+  background-color: #ffffff;
+  border-radius: 6px;
+  padding: 6px;
+  border: 1px solid rgba(128, 128, 128, 0.2);
+}
+
+/* 产品首页参数摘要标签 */
+.a256s-hero-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin: 0.75rem 0 1.25rem;
+}
+
+.a256s-hero-badges span {
+  display: inline-block;
+  padding: 0.25rem 0.65rem;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  background-color: rgba(74, 58, 148, 0.12);
+  color: var(--pst-color-primary);
+  border: 1px solid rgba(74, 58, 148, 0.25);
+}
+
+/* 宽表格（如引脚表、外设复用表）更易扫描 */
+.bd-article table.table {
+  font-size: 0.9rem;
+}
+
+.bd-article table.table td code {
+  white-space: nowrap;
+}
+
+/* 引脚汇总列表允许自然换行 */
+.pin-list-block code {
+  white-space: normal !important;
+  word-break: break-word;
+  line-height: 1.6;
+}

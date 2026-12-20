@@ -1,0 +1,25 @@
+# Read the Docs configuration file for Sphinx projects
+# See https://docs.readthedocs.io/en/stable/config-file/v2.html for details
+
+# Required
+version: 2
+
+# Set the OS, Python version and other tools you might need
+build:
+  os: ubuntu-22.04
+  tools:
+    python: "3.12"
+
+# 语言由 conf.py 读取 READTHEDOCS_LANGUAGE 环境变量自动切换：
+#   - 中文项目（主项目）：默认 zh_CN
+#   - 英文项目（翻译项目）：RTD 注入 READTHEDOCS_LANGUAGE=en
+# 在 Read the Docs 后台为英文创建「翻译项目」并关联到中文主项目即可。
+
+python:
+  install:
+    - requirements: requirements.txt
+
+sphinx:
+  configuration: source/conf.py
+  # 如需对损坏的引用更严格，可开启：
+  # fail_on_warning: true
