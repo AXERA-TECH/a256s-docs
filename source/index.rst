@@ -63,10 +63,3 @@ A256S AI 核心板在线文档
    03_interfaces/index
    04_pinout/index
    05_hardware_specs/index
-
-.. toctree::
-   :maxdepth: 1
-   :caption: 附录
-
-   changelog
-   safety_legal
