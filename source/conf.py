@@ -43,7 +43,13 @@ html_theme = 'sphinx_book_theme'
 html_static_path = ['_static']
 html_title = 'A256S AI 核心板在线文档'
 html_logo = '_static/axera_logo.png'
-html_css_files = ['css/custom.css']
+html_css_files = [
+    'css/custom.css',
+    'viewer3d/a256s-3d-viewer.css',
+]
+html_js_files = [
+    ('viewer3d/a256s-3d-loader.js', {'defer': 'defer'}),
+]
 
 html_theme_options = {
     'repository_url': 'https://github.com/AXERA-TECH/a256s-docs',
