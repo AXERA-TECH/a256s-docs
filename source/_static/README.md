@@ -10,3 +10,4 @@
 - `04_pinout/`：LPCAMM2 连接器 Bank 布局与功能着色引脚图。
 - `05_hardware_specs/`：四视图机械尺寸图纸与轻量化 3D `.glb` 模型。
 - `viewer3d/`：本地同源 WebGL 3D 交互查看器（按需加载，不依赖外部 CDN）。
+- `assistant/`：在线文档问答小助手前端客户端（对接 `docs-assistant` API）。

@@ -43,12 +43,29 @@ html_theme = 'sphinx_book_theme'
 html_static_path = ['_static']
 html_title = 'A256S AI 核心板在线文档'
 html_logo = '_static/axera_logo.png'
+
+# 所有构建环境都使用独立部署的 docs-assistant API。RTD 和本地 Sphinx
+# 只生成静态页面；如需切换服务地址，请通过 DOCS_ASSISTANT_API_URL 覆盖。
+docs_assistant_api_url = os.environ.get(
+    'DOCS_ASSISTANT_API_URL',
+    'https://chatbot.hlleng.xx.kg/api/docs-assistant',
+).strip()
+
 html_css_files = [
     'css/custom.css',
     'viewer3d/a256s-3d-viewer.css',
+    'assistant/assistant.css',
 ]
 html_js_files = [
     ('viewer3d/a256s-3d-loader.js', {'defer': 'defer'}),
+    (
+        'assistant/assistant.js',
+        {
+            'defer': 'defer',
+            'data-api-url': docs_assistant_api_url,
+            'data-language': language,
+        },
+    ),
 ]
 
 html_theme_options = {

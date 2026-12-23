@@ -40,7 +40,7 @@ A256S AI 核心板在线文档
      - 了解核心算力、内存带宽、系统架构、版本差异与大模型负载能力
      - :doc:`01_overview/index`
    * - **开发板上手**
-     - 准备物料、确认底板接口与 DBG 串口接线、AXDL 烧录固件、配置 SFP+ 有线网或 USB3 NCM 传文件
+     - 准备物料、确认底板接口与 DBG 串口接线、AXDL 烧录固件、配置 SFP+ / USB3 NCM 传文件及 ``ax-config`` 内存划分
      - :doc:`02_quick_start/index`
    * - **载板硬件设计**
      - 查阅 PCIe 5.0 / AXLink、共享 SerDes、USB / 以太网、GPIO 复用、参考电压与启动模式配置规范
