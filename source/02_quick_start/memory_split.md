@@ -1,12 +1,12 @@
 (sec-qs-memory-split)=
 # 内存划分（OS MEM / CMM 调整）
 
-A256S（AX8860P）板载的 32 GB / 64 GB / 128 GB LPDDR5X 物理内存划分为两部分使用：
+A256S 板载的 32 GB / 64 GB / 128 GB LPDDR5X 物理内存划分为两部分使用：
 
 - **OS MEM**：Linux 操作系统与常规应用程序（Python、Web 服务、文件缓存等）可用内存；
 - **CMM**：NPU 推理与视频编解码等硬件模块使用的连续内存池。
 
-在端侧运行大语言模型（LLM / VLM）或多路视觉流水线时，通常需要根据模型体量调整两者的划分比例。官方推荐使用 **[AX Config（`AXERA-TECH/ax-config`）](https://github.com/AXERA-TECH/ax-config)** 工具完成查询与调整，工具已内置对 `AX8860P` 的完整适配。
+在端侧运行大语言模型（LLM / VLM）或多路视觉流水线时，通常需要根据模型体量调整两者的划分比例。官方推荐使用 **[AX Config（`AXERA-TECH/ax-config`）](https://github.com/AXERA-TECH/ax-config)** 工具完成查询与调整，工具已内置对 A256S 的完整适配。
 
 ## 安装 AX Config
 

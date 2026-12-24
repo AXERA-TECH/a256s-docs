@@ -4,7 +4,6 @@ A256S AI 核心板在线文档
 .. raw:: html
 
    <div class="a256s-hero-badges">
-     <span>AX8860P</span>
      <span>256 TOPS</span>
      <span>256-bit LPDDR5X</span>
      <span>最大 128 GB</span>
@@ -15,7 +14,7 @@ A256S AI 核心板在线文档
      <span>单 5V 供电</span>
    </div>
 
-**A256S** 是爱芯元智基于 **AX8860P** 推出的高算力边缘 AI 核心板。核心板在 ``78 × 78 mm`` 的尺寸内集成了 SoC、最高 128 GB 的 256-bit LPDDR5X 内存、板载存储与全部电源转换，通过 644 针 LPCAMM2 型连接器与载板互联，仅需单一 5V 供电，适用于端侧大模型推理、多路视频智能、机器人与私有 AI 设备。
+**A256S** 是爱芯元智推出的高算力边缘 AI 核心板。核心板在 ``78 × 78 mm`` 的尺寸内集成了 SoC、最高 128 GB 的 256-bit LPDDR5X 内存、板载存储与全部电源转换，通过 644 针 LPCAMM2 型连接器与载板互联，仅需单一 5V 供电，适用于端侧大模型推理、多路视频智能、机器人与私有 AI 设备。
 
 .. figure:: _static/01_overview/a256s_module.png
    :alt: A256S AI 核心板外观图
