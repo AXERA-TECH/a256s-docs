@@ -21,6 +21,8 @@
 ```{tip}
 **原始 CAD 模型下载**：如需在 SolidWorks、Altium Designer、Fusion 360 或 KiCad 中进行结构干涉检查，请下载原始 STEP 压缩包：
 [3D_8860SOM_3106B_202612181730.step.zip（6.8 MB，GitHub Release）](https://github.com/AXERA-TECH/a256s-docs/releases/download/hardware-3d-20261218/3D_8860SOM_3106B_202612181730.step.zip)
+
+如需进一步评估外壳装配关系，请继续查阅 [透明亚克力外壳装配预览](sec-acrylic-enclosure)。
 ```
 
 ## 关键尺寸摘要

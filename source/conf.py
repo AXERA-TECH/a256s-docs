@@ -58,6 +58,7 @@ html_css_files = [
 ]
 html_js_files = [
     ('viewer3d/a256s-3d-loader.js', {'defer': 'defer'}),
+    ('viewer3d/a256s-embed.js', {'defer': 'defer'}),
     (
         'assistant/assistant.js',
         {
